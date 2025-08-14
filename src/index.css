@@ -1,0 +1,160 @@
+*{
+    padding:0 ;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --darkRed: hsl(10, 79%, 65%);
+    --lightRed: hsl(26, 66%, 93%); 
+    --blue: hsl(186, 34%, 65%);
+    --darkBrown: hsl(25, 47%, 15%);
+    --lightBrown: hsl(28, 10%, 53%);
+}
+body{
+    background-color: var(--lightRed);
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+}
+.main-div{
+    width: 100%;
+    max-width: 45%;
+}
+
+.navbar{
+    background-color: var(--darkRed);
+    border-radius: 1rem;
+}
+.analysis{
+    background-color: white;
+    border-radius: 1rem;
+    margin-top: 1.7rem;
+}
+hr{
+    opacity: 0.5;
+    color: var(--darkRed);
+    margin: 1.6rem 0;
+}
+.last-days, h1{
+    color: var(--darkBrown);
+}
+h1{
+    margin-bottom: 2.2rem;
+    font-size: 3.28rem;
+}
+.chart{
+    width: 100%;
+    min-height: 17rem;
+}
+.total{
+    color: var(--lightBrown);
+}
+
+.profit{
+    float: right;
+    display: block;
+}
+
+/*  min 374px and max 479px  */
+@media screen and (min-width: 23.4rem ) and (max-width: 30rem){
+    .main-div{
+        max-width: 100%;
+    }
+    .analysis{
+        margin-top: 0.8rem;
+    }
+    .analysis h3{
+        font-size: 1.3rem;
+    }
+    .last-days{
+        font-size: 1rem;
+    }
+    h1{
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    .total{
+        font-size: 0.9rem;
+    }
+    .chart{
+        min-height: 8.25rem ;
+    }
+    hr{
+        margin: 1rem 0;
+    }
+}
+
+ /*  min 480px and max 608px  */
+@media screen and (min-width: 30rem ) and (max-width: 38rem){
+    .main-div{
+        max-width: 95%;
+    }
+    .analysis{
+        margin-top: 0.8rem;
+    }
+    .analysis h3{
+        font-size: 1.5rem;
+    }
+    .last-days{
+        font-size: 1.3rem;
+    }
+    h1{
+        font-size: 2.2rem;
+        margin-bottom: 1.5rem;
+    }
+    .total{
+        font-size: 1.2rem;
+    }
+    .chart{
+        min-height: 10rem ;
+    }
+    hr{
+        margin: 1.2rem 0;
+    }
+} 
+ /*  min 608px and max 800px  */
+@media screen and (min-width: 38rem ) and (max-width: 50rem){
+    .main-div{
+        max-width: 85%;
+    }
+    .analysis h3{
+        font-size: 1.7rem;
+    }
+    .last-days{
+        font-size: 1.5rem;
+    }
+    .chart{
+        min-height: 11rem ;
+    }
+} 
+
+ /*  min 800px and max 1040px  */
+@media screen and (min-width: 50rem ) and (max-width: 65rem){
+    .main-div{
+        max-width: 70%;
+    }
+    .analysis h3{
+        font-size: 2rem;
+    }
+    .last-days{
+        font-size: 2rem;
+    }
+    .chart{
+        min-height: 12rem ;
+    }
+} 
+
+ /*  min 1040px and max 1440px  */
+@media screen and (min-width: 65rem ) and (max-width: 90rem){
+    .main-div{
+        max-width: 50%;
+    }
+    .analysis h3{
+        font-size: 2.2rem;
+    }
+    .last-days{
+        font-size: 2rem;
+    }
+    .chart{
+        min-height: 13rem ;
+    }
+} 
